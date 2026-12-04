@@ -1,0 +1,5 @@
+title: DocLog
+description: Legal information for the DocLog Android app
+lang: en
+exclude:
+  - README.md
